@@ -29,6 +29,9 @@ Inspired by: PipeWire
 - Study the named open-source counterpart(s) for interface,
   edge-case, and packaging conventions; adopt what fits SigmaOS
   identity and record deliberate divergences in the wiki.
+- PipeWire counterpart: follow session-manager conventions —
+  wireplumber policy scripts, `pipewire.conf` context
+  objects, portal permissions, and PulseAudio-compat API.
 Fleet-wide rules (apply to every change in this repo):
 
 - SigmaOS-native code and docs only — no upstream project references;
