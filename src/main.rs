@@ -20,24 +20,29 @@ fn fail(msg: impl std::fmt::Display) -> ExitCode {
     ExitCode::FAILURE
 }
 
-fn usage() -> ! {
-    eprintln!(
-        "usage: sigmaos-a2dp [--config PATH] <command>\n\
+const USAGE: &str = "usage: sigmaos-a2dp [--config PATH] <command>\n\
          \n\
          commands:\n\
          \x20 list\n\
          \x20 codecs\n\
          \x20 set <device> <source|sink> <codec|auto> [bitpool]\n\
          \x20 clear <device>\n\
-         \x20 show <device>"
-    );
+         \x20 show <device>";
+
+fn usage() -> ! {
+    eprintln!("{USAGE}");
     std::process::exit(2);
+}
+
+fn help() -> ! {
+    println!("{USAGE}");
+    std::process::exit(0);
 }
 
 fn main() -> ExitCode {
     let mut args: Vec<String> = std::env::args().skip(1).collect();
     if args.iter().any(|a| a == "--help" || a == "-h") {
-        usage();
+        help();
     }
     let mut store = CodecStore::new();
     if let Some(pos) = args.iter().position(|a| a == "--config") {
