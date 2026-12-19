@@ -1,6 +1,6 @@
 ---
 name: sigmaos-a2dp-maintenance
-description: Maintain SigmaOS-a2dp (system): A2DP
+description: "Maintain SigmaOS-a2dp (system): A2DP"
 ---
 
 # SigmaOS-a2dp Maintenance & Parity Skill
