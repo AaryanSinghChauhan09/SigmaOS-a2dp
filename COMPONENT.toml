@@ -7,7 +7,7 @@ description = "Bluetooth A2DP codec and profile management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-a2dp"]
 depends_on = []
 
 [maturity]
