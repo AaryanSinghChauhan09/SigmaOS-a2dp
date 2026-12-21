@@ -3,7 +3,7 @@ name = "SigmaOS-a2dp"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "A2DP"
+description = "SigmaOS-a2dp — Multimedia component for SigmaOS."
 upstream = []
 
 [contract]
