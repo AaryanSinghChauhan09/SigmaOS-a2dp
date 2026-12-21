@@ -1,6 +1,6 @@
 # SigmaOS-a2dp
 
-- **Description:** A2DP
+- **Description:** SigmaOS-a2dp — Multimedia component for SigmaOS.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~598 non-empty LOC
 - **Tests:** `tests/` present
