@@ -4,7 +4,7 @@ A2DP
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-a2dp`
 - **Maturity:** Implemented
 - **Language:** rust
 
