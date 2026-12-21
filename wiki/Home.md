@@ -4,7 +4,7 @@ A2DP
 
 ## Overview
 
-`SigmaOS-a2dp` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-a2dp` — Bluetooth A2DP codec and profile management. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
