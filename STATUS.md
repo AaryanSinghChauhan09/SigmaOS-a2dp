@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** A2DP
+- **Description:** Bluetooth A2DP codec and profile management
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-a2dp` · Version `0.1.0` · Kind `multimedia` · Category `Multimedia`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
